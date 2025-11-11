@@ -1,0 +1,93 @@
+.tender-detail-page {
+  padding: 30px;
+}
+
+.tender-detail-page.loading {
+  text-align: center;
+  padding: 100px 30px;
+  color: #6b7280;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #1e293b;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 24px;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.detail-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.detail-description {
+  margin: 0;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-badge.status-draft {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.status-badge.status-submitted {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.status-badge.status-under-review {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.status-awarded {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.status-rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}

@@ -1,0 +1,48 @@
+.dashboard-page {
+  padding: 30px;
+}
+
+.dashboard-page h1 {
+  margin: 0 0 24px 0;
+  font-size: 2rem;
+  color: #1e293b;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.role-badge {
+  text-transform: capitalize;
+  color: #3b82f6;
+}
+
+.org-id {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 8px;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: #1e293b;
+}
